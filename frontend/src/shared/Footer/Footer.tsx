@@ -31,7 +31,7 @@ export const Footer = () => (
         <div>
           <h4 className="font-medium text-xs sm:text-sm uppercase tracking-wider mb-3 sm:mb-4 text-text-inverse/40">Контакты</h4>
           <div className="flex flex-col gap-2 sm:gap-3 text-text-inverse/70 text-sm">
-            <a href="tel:+79991234567" className="hover:text-accent transition-colors py-1">+7 (999) 123-45-67</a>
+            <a href="tel:+79991234567" className="hover:text-accent transition-colors py-1">+7 (985) 955-54-44</a>
             <a href="mailto:info@eli-shop.ru" className="hover:text-accent transition-colors py-1">info@eli-shop.ru</a>
             <span>г. Москва, ул. Лесная, 15</span>
           </div>

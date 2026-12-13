@@ -21,7 +21,7 @@ export const FinalCta = () => (
           Перейти в каталог
         </Link>
         <a href="tel:+79991234567" className="btn-outline text-base sm:text-lg px-8 sm:px-12 py-4 sm:py-5 border-text-inverse/20 text-text-inverse hover:border-text-inverse/40 hover:bg-text-inverse/5 focus-visible:ring-offset-primary">
-          +7 (999) 123-45-67
+          +7 (985) 955-54-44
         </a>
       </div>
     </div>

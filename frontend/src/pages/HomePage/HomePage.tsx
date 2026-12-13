@@ -15,9 +15,9 @@ export const HomePage = () => (
       <a
         href="tel:+79991234567"
         className="text-xs font-medium tracking-wide text-primary/80 hover:text-primary transition-colors"
-        aria-label="Позвонить по номеру +7 (999) 123-45-67"
+        aria-label="Позвонить по номеру +7 (985) 955-54-44"
       >
-        +7 (999) 123-45-67
+        +7 (985) 955-54-44
       </a>
     </div>
     <HeroSection />
